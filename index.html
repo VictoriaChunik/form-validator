@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="bg-photo"><div class="bg-layer"></div></div>
+    <div class="bg-overlay"></div>
+
+    <div class="wrapper">
+
+        <!-- Form -->
+        <div class="card" id="form-card">
+            <div class="card-header">
+                <div class="logo">✦</div>
+                <h1>Создать аккаунт</h1>
+                <p>Заполните все поля для регистрации</p>
+            </div>
+
+            <form id="register-form" novalidate>
+
+                <div class="field" id="field-name">
+                    <label for="name">Имя</label>
+                    <div class="input-wrap">
+                        <span class="field-icon">👤</span>
+                        <input type="text" id="name" placeholder="Введите ваше имя" autocomplete="off">
+                        <span class="status-icon" aria-hidden="true"></span>
+                    </div>
+                    <span class="error-msg" role="alert"></span>
+                </div>
+
+                <div class="field" id="field-email">
+                    <label for="email">Email</label>
+                    <div class="input-wrap">
+                        <span class="field-icon">✉️</span>
+                        <input type="email" id="email" placeholder="example@mail.com" autocomplete="off">
+                        <span class="status-icon" aria-hidden="true"></span>
+                    </div>
+                    <span class="error-msg" role="alert"></span>
+                </div>
+
+                <div class="field" id="field-phone">
+                    <label for="phone">Телефон</label>
+                    <div class="input-wrap">
+                        <span class="field-icon">📱</span>
+                        <input type="tel" id="phone" placeholder="+7 (999) 999-99-99" autocomplete="off">
+                        <span class="status-icon" aria-hidden="true"></span>
+                    </div>
+                    <span class="error-msg" role="alert"></span>
+                </div>
+
+                <div class="field" id="field-password">
+                    <label for="password">Пароль</label>
+                    <div class="input-wrap">
+                        <span class="field-icon">🔒</span>
+                        <input type="password" id="password" placeholder="Минимум 8 символов" autocomplete="off">
+                        <button type="button" class="toggle-password" id="toggle-password" tabindex="-1">👁</button>
+                    </div>
+                    <div class="strength-bar" id="strength-bar">
+                        <div class="strength-fill" id="strength-fill"></div>
+                    </div>
+                    <span class="strength-label" id="strength-label"></span>
+                    <span class="error-msg" role="alert"></span>
+                </div>
+
+                <div class="field" id="field-confirm">
+                    <label for="confirm">Подтверждение пароля</label>
+                    <div class="input-wrap">
+                        <span class="field-icon">🔑</span>
+                        <input type="password" id="confirm" placeholder="Повторите пароль" autocomplete="off">
+                        <span class="status-icon" aria-hidden="true"></span>
+                    </div>
+                    <span class="error-msg" role="alert"></span>
+                </div>
+
+                <button type="submit" class="submit-btn" id="submit-btn">
+                    <span class="btn-text">Зарегистрироваться</span>
+                    <span class="btn-loader" aria-hidden="true"></span>
+                </button>
+
+            </form>
+        </div>
+
+        <!-- Success -->
+        <div class="success-card" id="success-card">
+            <div class="success-icon">🎉</div>
+            <h2>Готово!</h2>
+            <p>Аккаунт успешно создан</p>
+            <button class="reset-btn" id="reset-btn">Назад</button>
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
